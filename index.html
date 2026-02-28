@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Prompt Generator PRO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🚀 Ultimate Prompt Generator PRO</h1>
+
+<select id="themeSelect">
+<option value="cinematic">Cinematic</option>
+<option value="tiktok">TikTok Affiliate</option>
+<option value="veo">Veo 3 Style</option>
+<option value="ads">Commercial Ads</option>
+<option value="premium">🔥 Premium High Conversion (PRO)</option>
+<option value="story">🔥 Emotional Storytelling (PRO)</option>
+</select>
+
+<input type="text" id="productName" placeholder="Nama Produk (opsional)">
+<input type="file" id="mediaInput" accept="image/*,video/*">
+
+<div class="preview" id="preview"></div>
+
+<textarea id="promptOutput" rows="6" placeholder="Generated Prompt..."></textarea>
+<textarea id="scriptOutput" rows="5" placeholder="Voice Over Script..."></textarea>
+<textarea id="captionOutput" rows="4" placeholder="Caption + Hashtag..."></textarea>
+
+<button onclick="generateAll()">Generate All</button>
+<button onclick="copyAll()">Copy All</button>
+<button onclick="downloadAll()">Download</button>
+<button onclick="unlockPro()">Unlock PRO</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
